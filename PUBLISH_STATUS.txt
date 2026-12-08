@@ -1,0 +1,4 @@
+Local project and report are complete. GitHub push is pending authentication.
+Repository: https://github.com/IvyWeiii/DS507
+The existing remote has not yet received these final-project files. Do not submit the code URL until the files are uploaded.
+The local Git checkout is ready at /Users/ivy/Documents/New project/output/datasci507_final/github_checkout
